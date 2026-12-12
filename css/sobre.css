@@ -1,0 +1,54 @@
+.banner-u1277 {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 6.5rem 7% 3.5rem;
+  background-color: var(--bg-black);
+  background-image:
+    url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'96'%20height%3D'96'%20viewBox%3D'0%200%2096%2096'%3E%3Cg%20stroke%3D'%2363dce6'%20stroke-width%3D'1.5'%20stroke-linecap%3D'square'%20opacity%3D'0.22'%3E%3Cline%20x1%3D'48'%20y1%3D'42'%20x2%3D'48'%20y2%3D'54'%2F%3E%3Cline%20x1%3D'42'%20y1%3D'48'%20x2%3D'54'%20y2%3D'48'%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"),
+    linear-gradient(to right, rgba(0, 0, 0, 0.88) 15%, rgba(3, 9, 13, 0.45) 55%, rgba(0, 0, 0, 0.18) 100%),
+    url('../images/u1277.jpg');
+  background-size: 96px 96px, cover, cover;
+  background-position: top center, center, center;
+}
+
+.conteudo {
+  max-width: 34rem;
+  padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sharp);
+  background-color: var(--bg-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.conteudo h1 {
+  margin-top: 0.65rem;
+  color: var(--cyan);
+  font-family: var(--font-mono);
+  font-size: clamp(2rem, 4.2vw, 2.95rem);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+}
+
+.conteudo p {
+  color: var(--ink-body);
+  font-family: var(--font-sans);
+  font-size: 0.98rem;
+  line-height: 1.68;
+  margin-bottom: 1rem;
+}
+
+.conteudo p:last-of-type {
+  margin-bottom: 1.85rem;
+}
+
+@media (max-width: 768px) {
+  .banner-u1277 {
+    padding: 8.5rem 5% 3rem;
+    background-image:
+      url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'96'%20height%3D'96'%20viewBox%3D'0%200%2096%2096'%3E%3Cg%20stroke%3D'%2363dce6'%20stroke-width%3D'1.5'%20stroke-linecap%3D'square'%20opacity%3D'0.22'%3E%3Cline%20x1%3D'48'%20y1%3D'42'%20x2%3D'48'%20y2%3D'54'%2F%3E%3Cline%20x1%3D'42'%20y1%3D'48'%20x2%3D'54'%20y2%3D'48'%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"),
+      linear-gradient(rgba(0, 0, 0, 0.82), rgba(0, 0, 0, 0.82)),
+      url('../images/u1277.jpg');
+  }
+}
