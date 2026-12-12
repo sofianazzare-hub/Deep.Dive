@@ -1,0 +1,25 @@
+.pagina-historia {
+  margin: 0;
+  padding: 0;
+  background-color: #f5f2e9;
+  background-image: none;
+}
+
+.historia-galeria {
+  width: 100%;
+  padding-top: 70px;
+}
+
+.quadrinho {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+}
+
+@media (max-width: 768px) {
+  .historia-galeria {
+    padding-top: 110px;
+  }
+}
