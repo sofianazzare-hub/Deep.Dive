@@ -1,5 +1,11 @@
-.banner-u1277 {
+body {
   min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.banner-u1277 {
+  flex: 1;
   display: flex;
   align-items: center;
   padding: 6.5rem 7% 3.5rem;
@@ -43,6 +49,79 @@
   margin-bottom: 1.85rem;
 }
 
+.footer {
+  width: 100%;
+  padding: 1.5rem 7%;
+  background-color: var(--bg-header);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid rgba(99, 220, 230, 0.16);
+}
+
+.footer-conteudo {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+  text-align: center;
+}
+
+.footer h4 {
+  color: var(--cyan);
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+}
+
+.footer .lista {
+  list-style: none;
+  counter-reset: webgrafia;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem clamp(1.25rem, 3vw, 2.5rem);
+  margin: 0;
+  padding: 0;
+}
+
+.footer .lista li {
+  counter-increment: webgrafia;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.footer .lista li::before {
+  content: "0" counter(webgrafia) ".";
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+}
+
+.footer .lista a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  padding: 0.2rem 0.15rem;
+  border-bottom: 1px solid transparent;
+  color: var(--ink-white);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  transition: color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.footer .lista a:hover,
+.footer .lista a:focus-visible {
+  color: var(--cyan-bright);
+  border-bottom-color: var(--cyan);
+}
+
 @media (max-width: 768px) {
   .banner-u1277 {
     padding: 8.5rem 5% 3rem;
@@ -50,5 +129,17 @@
       url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'96'%20height%3D'96'%20viewBox%3D'0%200%2096%2096'%3E%3Cg%20stroke%3D'%2363dce6'%20stroke-width%3D'1.5'%20stroke-linecap%3D'square'%20opacity%3D'0.22'%3E%3Cline%20x1%3D'48'%20y1%3D'42'%20x2%3D'48'%20y2%3D'54'%2F%3E%3Cline%20x1%3D'42'%20y1%3D'48'%20x2%3D'54'%20y2%3D'48'%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"),
       linear-gradient(rgba(0, 0, 0, 0.82), rgba(0, 0, 0, 0.82)),
       url('../images/u1277.jpg');
+  }
+
+  .footer {
+    padding: 1.25rem 5%;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer .lista {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.45rem;
   }
 }
